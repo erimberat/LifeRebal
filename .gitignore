@@ -1,0 +1,20 @@
+# CMake ve derleme ciktilari
+build/
+out/
+cmake-build-*/
+CMakeUserPresets.json
+
+# Derlenmis ikili ve ara dosyalar
+*.exe
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.so
+*.pdb
+
+# IDE klasorleri
+.vs/
+.vscode/
+.idea/
